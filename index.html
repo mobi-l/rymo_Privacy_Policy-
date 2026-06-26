@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Pulse FES | Rymo Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #0B1D35;
+      --blue:       #1A7FE8;
+      --blue-light: #EAF3FD;
+      --slate:      #5C6E85;
+      --ink:        #1A2535;
+      --muted:      #7A8899;
+      --divider:    #DDE5EF;
+      --bg:         #F6F9FC;
+      --white:      #FFFFFF;
+      --signal:     #00C2E0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    /* ── HEADER ──────────────────────────────────── */
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 24px 48px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* subtle signal-wave SVG in header */
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent 0%, var(--signal) 40%, var(--blue) 70%, transparent 100%);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--signal);
+      box-shadow: 0 0 8px var(--signal);
+    }
+
+    .brand-name {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--signal);
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(28px, 5vw, 38px);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      letter-spacing: 0.02em;
+    }
+
+    /* ── LAYOUT ──────────────────────────────────── */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    /* ── SUMMARY CARD ─────────────────────────────── */
+    .summary-card {
+      background: var(--blue-light);
+      border-left: 3px solid var(--blue);
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin-bottom: 52px;
+      font-size: 14.5px;
+      color: #1B3A5C;
+      line-height: 1.65;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    /* ── SECTIONS ─────────────────────────────────── */
+    section {
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    p {
+      font-size: 15px;
+      color: #2E3F52;
+      margin-bottom: 14px;
+      line-height: 1.8;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    /* ── DATA TABLE ───────────────────────────────── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .data-table th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+    }
+
+    .data-table th:first-child { border-radius: 6px 0 0 0; }
+    .data-table th:last-child  { border-radius: 0 6px 0 0; }
+
+    .data-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--divider);
+      vertical-align: top;
+      color: #2E3F52;
+      line-height: 1.6;
+    }
+
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:nth-child(even) td { background: #F0F5FA; }
+
+    /* ── INLINE LIST ──────────────────────────────── */
+    ul.policy-list {
+      padding-left: 20px;
+      margin: 12px 0 14px;
+    }
+
+    ul.policy-list li {
+      font-size: 15px;
+      color: #2E3F52;
+      margin-bottom: 8px;
+      line-height: 1.7;
+    }
+
+    /* ── CONTACT BOX ──────────────────────────────── */
+    .contact-box {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 28px 32px;
+    }
+
+    .contact-box h2 { color: var(--white); }
+
+    .contact-box p { color: rgba(255,255,255,0.7); }
+
+    .contact-box a {
+      color: var(--signal);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* ── FOOTER ───────────────────────────────────── */
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--divider);
+    }
+
+    /* ── RESPONSIVE ───────────────────────────────── */
+    @media (max-width: 600px) {
+      .data-table { display: block; overflow-x: auto; }
+      .contact-box { padding: 22px 20px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Rymo Technologies</span>
+    </div>
+    <h1>Privacy Policy<br>Pulse FES</h1>
+    <p class="meta">Effective date: June 26, 2025 &nbsp;·&nbsp; Last updated: June 26, 2025</p>
+  </div>
+</header>
+
+<!-- ── MAIN ── -->
+<main>
+
+  <div class="summary-card">
+    <strong>Plain-language summary</strong>
+    Pulse FES is a companion app for Rymo's Functional Electrical Stimulation device. We collect only the data required to operate and improve the app. We do not sell your data. Health-related session data stays on your device unless you choose to share it.
+  </div>
+
+  <!-- 1 -->
+  <section>
+    <p class="section-label">01</p>
+    <h2>Who We Are</h2>
+    <p>Pulse FES ("the App") is developed and published by <strong>Rymo Technologies Private Limited</strong>, a company registered in India. This Privacy Policy explains how we handle information when you use the Pulse FES mobile application on Android or iOS devices.</p>
+    <p>For questions about this policy, contact us at the address provided in the Contact section below.</p>
+  </section>
+
+  <!-- 2 -->
+  <section>
+    <p class="section-label">02</p>
+    <h2>Information We Collect</h2>
+    <p>We collect the minimum information necessary to provide you with a functional and safe experience.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>What is collected</th>
+          <th>Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Device information</strong></td>
+          <td>Device model, OS version, app version, unique device identifier</td>
+          <td>Compatibility and crash diagnosis</td>
+        </tr>
+        <tr>
+          <td><strong>BLE connection data</strong></td>
+          <td>Paired Pulse hardware device ID, connection status, signal quality</td>
+          <td>Establishing and maintaining device pairing</td>
+        </tr>
+        <tr>
+          <td><strong>Session data</strong></td>
+          <td>Stimulation parameters (intensity, frequency, duration), session timestamps</td>
+          <td>Storing your therapy session history</td>
+        </tr>
+        <tr>
+          <td><strong>Crash &amp; diagnostic logs</strong></td>
+          <td>Stack traces, error logs, app state at time of crash (via Firebase Crashlytics)</td>
+          <td>Identifying and fixing bugs</td>
+        </tr>
+        <tr>
+          <td><strong>Usage analytics</strong></td>
+          <td>Screens visited, feature interactions, session frequency (via Firebase Analytics)</td>
+          <td>Improving the app experience</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do <strong>not</strong> collect your name, email address, phone number, location, camera, microphone, or contact list, unless you explicitly provide them for support purposes.</p>
+  </section>
+
+  <!-- 3 -->
+  <section>
+    <p class="section-label">03</p>
+    <h2>How We Use Your Information</h2>
+    <p>Information collected is used solely for the following purposes:</p>
+    <ul class="policy-list">
+      <li>Operating the Pulse FES app and maintaining BLE connectivity with your device</li>
+      <li>Storing your therapy session history locally on your device</li>
+      <li>Identifying and resolving technical bugs or crashes</li>
+      <li>Understanding how users interact with the app to guide future improvements</li>
+      <li>Communicating with you when you contact us for support</li>
+    </ul>
+    <p>We do not use your information for advertising, profiling, or automated decision-making.</p>
+  </section>
+
+  <!-- 4 -->
+  <section>
+    <p class="section-label">04</p>
+    <h2>Health Data &amp; Medical Disclaimer</h2>
+    <p>Stimulation session parameters (intensity, frequency, channel settings, and duration) may constitute health-related data. This data is stored locally on your device and is not transmitted to our servers unless you explicitly export or share a session report.</p>
+    <p><strong>Pulse FES is a companion application for a medical device.</strong> It is designed to be used under the guidance of a qualified healthcare professional. The app does not provide medical advice, diagnosis, or treatment recommendations. Always consult your clinician before changing any therapy parameters.</p>
+  </section>
+
+  <!-- 5 -->
+  <section>
+    <p class="section-label">05</p>
+    <h2>Third-Party Services</h2>
+    <p>The app uses the following third-party services, which have their own privacy policies:</p>
+    <ul class="policy-list">
+      <li><strong>Firebase Crashlytics</strong> (Google LLC) — crash reporting and error logging. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy →</a></li>
+      <li><strong>Firebase Analytics</strong> (Google LLC) — anonymised usage analytics. Data is aggregated and does not identify individual users.</li>
+    </ul>
+    <p>We do not share your information with any other third parties, advertisers, or data brokers.</p>
+  </section>
+
+  <!-- 6 -->
+  <section>
+    <p class="section-label">06</p>
+    <h2>Data Storage &amp; Security</h2>
+    <p>Session history and device pairing data are stored locally on your device using secure platform-native storage (Android Keystore / iOS Secure Enclave where applicable). Crash and analytics data transmitted to Firebase is encrypted in transit using TLS.</p>
+    <p>We implement reasonable technical and organisational measures to protect your information. However, no method of electronic transmission is 100% secure, and we cannot guarantee absolute security.</p>
+  </section>
+
+  <!-- 7 -->
+  <section>
+    <p class="section-label">07</p>
+    <h2>Data Retention</h2>
+    <p>Local session data is retained on your device until you uninstall the app or manually clear it within the app settings. Firebase Crashlytics and Analytics data is retained for up to 90 days per Google's default retention policy. Support correspondence is retained for up to 12 months.</p>
+  </section>
+
+  <!-- 8 -->
+  <section>
+    <p class="section-label">08</p>
+    <h2>Advertising ID (AD_ID)</h2>
+    <p>The app includes Firebase SDKs which declare the <code>AD_ID</code> permission on Android. This identifier is used solely for Firebase's core functionality (crash deduplication and analytics). We do not use the Advertising ID to serve targeted advertisements. If you wish to opt out, you can reset or limit your Advertising ID in your device settings under <em>Google → Ads</em> (Android) or <em>Privacy → Tracking</em> (iOS).</p>
+  </section>
+
+  <!-- 9 -->
+  <section>
+    <p class="section-label">09</p>
+    <h2>Children's Privacy</h2>
+    <p>The Pulse FES app is not intended for use by children under the age of 13. We do not knowingly collect personal data from children. If you believe a child has provided us with personal information, please contact us and we will promptly delete it.</p>
+  </section>
+
+  <!-- 10 -->
+  <section>
+    <p class="section-label">10</p>
+    <h2>Your Rights</h2>
+    <p>Depending on your jurisdiction, you may have the right to:</p>
+    <ul class="policy-list">
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your data</li>
+      <li>Opt out of analytics data collection (via device settings)</li>
+      <li>Lodge a complaint with your local data protection authority</li>
+    </ul>
+    <p>To exercise any of these rights, contact us using the details in the Contact section below.</p>
+  </section>
+
+  <!-- 11 -->
+  <section>
+    <p class="section-label">11</p>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in the app or applicable law. When we make material changes, we will update the "Last updated" date at the top of this page. We encourage you to review this policy periodically.</p>
+    <p>Continued use of the app after changes become effective constitutes your acceptance of the revised policy.</p>
+  </section>
+
+  <!-- 12 -->
+  <section style="border-bottom:none; padding-bottom:0; margin-bottom:0;">
+    <div class="contact-box">
+      <p class="section-label" style="color:var(--signal);">12</p>
+      <h2>Contact Us</h2>
+      <p>If you have any questions or concerns about this Privacy Policy or how your data is handled, please reach out to us:</p>
+      <p>
+        <strong style="color:#fff;">Rymo Technologies Private Limited</strong><br>
+        Email: <a href="mailto:privacy@rymotechnologies.com">privacy@rymotechnologies.com</a><br>
+        Website: <a href="https://rymotechnologies.com" target="_blank" rel="noopener">rymotechnologies.com</a>
+      </p>
+      <p style="margin-top:12px;">We will respond to your inquiry within 30 days.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2025 Rymo Technologies Private Limited &nbsp;·&nbsp; Pulse FES Privacy Policy &nbsp;·&nbsp; All rights reserved
+</footer>
+
+</body>
+</html>
